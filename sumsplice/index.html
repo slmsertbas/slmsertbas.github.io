@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sumsplice · Number puzzles for iPhone and iPad</title>
+<meta name="description" content="Solve connected equations and unfold paper sculptures. Explore 80 Original puzzles, daily discoveries and weekly chapters in Sumsplice.">
+<style>
+:root{--ink:#252b27;--green:#154e40;--paper:#f6f2ea;--line:#d7d2c6;--rust:#a74922}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.05rem/1.55 system-ui,sans-serif}
+main{max-width:68rem;margin:auto;padding:0 clamp(1.3rem,5vw,4rem)}
+header,footer,nav{display:flex;align-items:center;flex-wrap:wrap;gap:1rem}
+header,footer{justify-content:space-between;padding:1.4rem 0}
+header{border-bottom:1px solid var(--line)}
+footer{font-size:.9rem;border-top:1px solid var(--line)}
+a{color:var(--green);text-underline-offset:.24em}
+a:focus-visible{outline:3px solid var(--rust);outline-offset:.3rem}
+strong{font:2rem Georgia,serif;letter-spacing:-.06em}
+strong:before,.tile:after{content:"";display:inline-block;border-top:1rem solid var(--rust);border-left:1rem solid transparent}
+strong:before{margin-right:.4rem;vertical-align:top}
+article{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:clamp(1.5rem,5vw,4rem);padding:clamp(2.5rem,7vw,5rem) 0}
+h1,h2{font:normal clamp(2.4rem,5.4vw,4.1rem)/1.03 Georgia,serif;letter-spacing:-.045em;margin:.8rem 0 1.2rem;text-wrap:balance}
+small{color:var(--green);letter-spacing:.11em;font-weight:600;font-size:.8rem}
+figure{margin:0;display:grid;grid-template-columns:3fr 1fr 3fr 1fr 3fr;align-items:center;text-align:center;gap:1rem .2rem;font:clamp(1.3rem,3vw,2rem) Georgia,serif}
+b{display:grid;place-items:center;aspect-ratio:1.15;border:1px solid var(--line);border-radius:.6rem;background:#fffdf9;font-weight:400;box-shadow:0 3px 0 #ded9cf}
+.tile{background:#dcebe3;color:var(--green);border-color:#91b7a9;position:relative;overflow:hidden}
+.tile:after{position:absolute;right:0;top:0}
+.target{background:#ebddc3}
+figcaption{grid-column:1/-1;font:normal .94rem/1.5 system-ui,sans-serif;color:var(--green)}
+section{display:grid;grid-template-columns:1fr 1fr;gap:2rem;border-top:1px solid var(--line);padding:2rem 0}
+h2{font-size:1.8rem;margin:0 0 .8rem;letter-spacing:-.03em}
+p{margin:0 0 .8rem}
+#tr,#en{scroll-margin-top:9rem}
+#tr:not(:target),#tr:target~#en{display:none}
+@media(max-width:720px){article,section{grid-template-columns:1fr}figure{width:min(100%,23rem);margin:auto;font-size:1.6rem}article{gap:1rem}section{gap:1.3rem}}
+</style>
+</head>
+<body>
+<main>
+<header><strong>Sumsplice</strong><nav aria-label="Language"><a href="#en">English</a><a href="#tr" lang="tr">Türkçe</a></nav></header>
+<div id="tr" lang="tr">
+<article>
+<div><small>iPhone ve iPad</small><h1>Bir taş, iki eşitlik.</h1>
+<p>İlk satırdaki 2 ile 4’ü topla. Sonucu kıvrık köşeye koyduğunda aynı 6 ikinci satırda da yerini alır. Peki 3’e ulaşmak için hangi taşı çıkarmalısın?</p></div>
+<figure><b>2</b>+<b>4</b>=<b class="tile">6</b><b class="tile">6</b>−<b>3</b>=<b class="target">3</b><figcaption>Kıvrık köşelerdeki iki 6 aynı taştır.</figcaption></figure>
+</article>
+<section>
+<div><h2>Kâğıt dünyalarını keşfet</h2><p>80 Orijinal bulmacayı çözerek kâğıt heykelleri ortaya çıkar. Her gün üç farklı zorlukta yeni bulmacalar, her hafta yedi bölümlük bir hikâye seni bekliyor.</p><p>Hesap açmadan çevrimdışı oynayabilirsin. İlerlemen cihazında saklanır.</p></div>
+<div><h2>Ücretsiz oyun ve Plus</h2><p>Günlük ve haftalık bulmacalar ücretsiz ve reklamsızdır. Orijinal bulmacaları ilk kez çözdüğünde ara sıra reklam gösterilir.</p><p>Tek seferlik Sumsplice Plus satın alımı tüm reklamları kaldırır, 24 Meydan Okuma bulmacasını ve süreli Sonsuz modunu açar. Abonelik yoktur.</p></div>
+</section>
+</div>
+<div id="en">
+<article>
+<div><small>iPhone &amp; iPad</small><h1>One tile, two equations.</h1>
+<p>Add 2 and 4 in the first row. Put the 6 in the folded corner and it starts the next row, too. Which tile do you subtract to make 3?</p></div>
+<figure><b>2</b>+<b>4</b>=<b class="tile">6</b><b class="tile">6</b>−<b>3</b>=<b class="target">3</b><figcaption>Both folded corners share the same 6.</figcaption></figure>
+</article>
+<section>
+<div><h2>Unfold a paper world</h2><p>Solve 80 Original puzzles to reveal paper sculptures. Come back for three fresh puzzles each day and a seven-episode chapter each week.</p><p>Play offline without an account. Progress stays on your device.</p></div>
+<div><h2>Free play and Plus</h2><p>Daily and weekly puzzles are free and ad-free. You may see an occasional ad after solving a new Original puzzle.</p><p>One Sumsplice Plus purchase removes ads and unlocks 24 Challenge puzzles and timed Endless mode. There’s no subscription.</p></div>
+</section>
+</div>
+<footer><span>© 2026 Selim Sertbaş</span><nav aria-label="Support"><a href="https://www.bulutvadi.com/sumsplice/support.html">Support / Destek</a><a href="https://www.bulutvadi.com/sumsplice/privacy.html">Privacy / Gizlilik</a></nav></footer>
+</main>
+</body>
+</html>
